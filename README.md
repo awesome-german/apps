@@ -30,6 +30,7 @@
 
 - [Speechling](https://speechling.com/deutsch) - Free German pronunciation practice with native speaker feedback.
 - [ELSA Speak German](https://elsaspeak.com/) - AI-powered pronunciation training.
+- [LearnBavarian](https://learn.bavarian.app) - Learn spoken Bavarian dialect by chatting with Resi, an AI character in a Wirtshaus; for learners who want to understand real Bavarian, paid after a free demo.
 
 ## Dictionary Apps
 
