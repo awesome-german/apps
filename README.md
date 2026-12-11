@@ -43,6 +43,7 @@
 - [Babbel](https://www.babbel.com/) - Conversation-focused German courses.
 - [Busuu](https://www.busuu.com/) - Learn German with grammar lessons and vocabulary practice.
 - [Lingoda](https://www.lingoda.com/) - Live online German classes with certified teachers.
+- [Klarweg](https://klarweg.co/) - German courses from A1 to C2 for Hindi speakers, with audio for every word (paid; first chapter of each level free).
 
 ## Reading & Listening Apps
 
