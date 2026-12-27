@@ -49,6 +49,7 @@
 - [LingQ](https://www.lingq.com/) - Learn German through reading and listening to content.
 - [Beelinguapp](https://www.beelinguapp.com/) - Read bilingual texts side-by-side.
 - [News in Slow German](https://www.newsinslowgerman.com/) - German news at slower speeds for learners.
+- [Beeblio](https://beebl.io/) - Read German stories, dialogues and articles built from words you know, with new words added gradually; tap any word for its meaning and audio; saved words go into spaced repetition.
 
 ## Flashcard Apps
 
