@@ -43,6 +43,7 @@
 - [Babbel](https://www.babbel.com/) - Conversation-focused German courses.
 - [Busuu](https://www.busuu.com/) - Learn German with grammar lessons and vocabulary practice.
 - [Lingoda](https://www.lingoda.com/) - Live online German classes with certified teachers.
+- [Spoklin](https://spoklin.com/) — German learning app/course with interactive audio lessons and vocabulary review in five interface languages. Freemium (currently free for 12 months).
 
 ## Reading & Listening Apps
 
